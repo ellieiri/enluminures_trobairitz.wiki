@@ -3,3 +3,5 @@ Voulant me spécialiser en histoire de l'art médiéval et m'intéressant aux ge
 À partir de ce postulat, comment alors analyser les textes produits par des trobairitz nommées, ainsi que leurs représentations dans les manuscrits provençaux A,K,I et l'énigmatique manuscrit H ? Le consensus qui résulte des rares analyses dédiées à ces images et à ces textes - témoignant d'un manque d'intérêt pour l'étude de productions artistiques féminines - est qu'il existerait une différence de traitement par rapport au genre entre les troubadours et les trobairitz (sous-entendant que les figures féminines sont moins originales et de moindre qualité par rapport à leurs homologues masculins).
 
 Or, le travail ici sera de démontrer que cette conclusion est faussée et anachronique. En effet, par une étude comparative entre les représentations masculines et féminines des 18 manuscrits provençaux inventoriés à ce jour.
+
+![image](https://user-images.githubusercontent.com/115409209/223113350-bc15b355-fb37-4ac3-ad23-0e9bbb8470ae.png)
