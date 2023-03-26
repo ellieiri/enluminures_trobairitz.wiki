@@ -1,5 +1,5 @@
 ### Point de départ : Wikipédia
 
-## Population de troubadours et trobairitz
+## Population de poètes et poétesses
 
-[https://fr.wikipedia.org/wiki/Liste_de_troubadours_et_troubadouresses](https://fr.wikipedia.org/wiki/Liste_de_troubadours_et_troubadouresses)
+[Liste DBPedia](https://dbpedia.org/page/Poet)
