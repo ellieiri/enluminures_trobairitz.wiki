@@ -95,19 +95,20 @@ Résultat : [requete_2_arriere_plan.csv](https://github.com/ellieiri/enluminures
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
-## Compter les arrière-plans par genre
+## Compter occurences de poète.sse.s
 
 <body>
     <p>
         
-    SELECT b.pk_background, ch.gender, count(*) as effectif
-    FROM character ch, background b
-    WHERE ch.fk_background = b.pk_background
-    GROUP BY b.pk_background, ch.gender;
+    SELECT p.label, count(*) as effectif
+    FROM character ch, person p
+    WHERE ch.fk_person = p.pk_person
+    GROUP BY p.pk_person;
 </p>
 
 
-Résultat : [requete_2_arriere_plan.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385847/requete_2_arriere_plan.csv)
+Résultat : [requete_1_occurrences.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385851/requete_1_occurrences.csv)
+
 
 
 
