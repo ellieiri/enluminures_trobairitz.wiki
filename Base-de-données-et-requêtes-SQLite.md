@@ -14,6 +14,8 @@
     WHERE ch.fk_body_position = bp.pk_body_position
     GROUP BY bp.pk_body_position, ch.gender;
 </p>
+
+
 Résultat : [requete_6_corps.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385814/requete_6_corps.csv)
 
 
