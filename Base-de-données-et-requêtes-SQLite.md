@@ -48,20 +48,20 @@ Résultat : [requete_3_habits.csv](https://github.com/ellieiri/enluminures_troba
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
-## Quels textes ont été écrits par Chrétien de Troyes et contiennent "Lion" dans leur titre ?
+## Compter les positions des mains par genre
 
 <body>
     <p>
         
-    SELECT *
-    FROM text_section ts
-    WHERE ts.fk_person = 1 
-    AND ts.title
-    LIKE '%Lion%'
+    SELECT hp.pk_hand_position, ch.gender, count(*) as effectif
+    FROM character ch, hand_position hp
+    WHERE ch.fk_hand_position = hp.pk_hand_position
+    GROUP BY hp.pk_hand_position, ch.gender;
 </p>
 
 
-Résultat : [requête 3.csv](https://github.com/ellieiri/enluminures_arthuriennes/files/10472198/requete.3.csv)
+Résultat : [requete_5_mains.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385841/requete_5_mains.csv)
+
 
 
 
