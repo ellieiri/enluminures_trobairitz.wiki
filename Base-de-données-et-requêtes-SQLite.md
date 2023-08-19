@@ -38,7 +38,8 @@ Résultat : [requete_6_corps.csv](https://github.com/ellieiri/enluminures_trobai
 </p>
 
 
-Résultat : [requete_6_corps.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385827/requete_6_corps.csv)
+Résultat : [requete_3_habits.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385833/requete_3_habits.csv)
+
 
 
 
