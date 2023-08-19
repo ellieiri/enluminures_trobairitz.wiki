@@ -25,19 +25,21 @@ Résultat : [requete_6_corps.csv](https://github.com/ellieiri/enluminures_trobai
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
-## Combien de manuscrits ont été produits au XIIIe siècle ?
+## Compter les types de vêtements par genre
 
 <body>
     <p>
         
-    SELECT COUNT (*)
-    FROM manuscript m
-    WHERE m.date 
-    LIKE '%XIII%'
+    SSELECT cl.definition, ch.gender
+    FROM person p,character ch, clothing cl
+    WHERE ch.fk_person = pk_person 
+    AND ch.fk_clothing = pk_clothing
+    GROUP BY cl.definition, ch.gender;
 </p>
 
 
-Résultat : [requête 2.csv](https://github.com/ellieiri/enluminures_arthuriennes/files/10472150/requete.2.csv)
+Résultat : [requete_6_corps.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385827/requete_6_corps.csv)
+
 
 
 </body>
