@@ -1,5 +1,7 @@
 ## Base de données SQLite
 
+La base de données qui a constitué le coeur de mon travail peut être téléchargé [ici](https://github.com/ellieiri/enluminures_trobairitz/blob/main/enluminurestrobairitz.db).
+
 ## Requêtes SQLite
 
 <html xmlns="http://www.w3.org/1999/xhtml">
