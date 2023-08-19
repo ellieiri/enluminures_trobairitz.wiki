@@ -115,3 +115,27 @@ Résultat : [requete_1_occurrences.csv](https://github.com/ellieiri/enluminures_
 
 </body>
 </html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+## Compter les objets par genre
+
+<body>
+    <p>
+        
+    SELECT o.pk_object, ch.gender, count(*) as effectif
+    FROM character ch, object o
+    WHERE ch.fk_object = o.pk_object
+    GROUP BY o.pk_object, ch.gender
+</p>
+
+
+Résultat : [requete_4_objets.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385853/requete_4_objets.csv)
+
+
+
+
+
+
+</body>
+</html>
