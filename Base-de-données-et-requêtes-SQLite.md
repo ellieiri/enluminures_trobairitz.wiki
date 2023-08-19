@@ -1,6 +1,6 @@
 ## Base de données SQLite
 
-La base de données qui a constitué le coeur de mon travail peut être téléchargé [ici](https://github.com/ellieiri/enluminures_trobairitz/blob/main/enluminurestrobairitz.db).
+La base de données qui a constitué le coeur de mon travail peut être téléchargée [ici](https://github.com/ellieiri/enluminures_trobairitz/blob/main/enluminurestrobairitz.db).
 
 ## Requêtes SQLite
 
@@ -73,20 +73,42 @@ Résultat : [requete_5_mains.csv](https://github.com/ellieiri/enluminures_trobai
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
-## Quels textes sont-ils illustrés par une enluminure légendée contenant "Guenièvre", et dans quels manuscrits ?
+## Compter les arrière-plans par genre
 
 <body>
     <p>
         
-    SELECT m.legend, m.fk_text_section, ms.pk_manuscript
-    FROM miniature m, miniature_is_in_manuscript mm, manuscript ms
-    WHERE m.legend LIKE '%Guenièvre%' 
-    AND mm.fk_manuscript = ms.pk_manuscript
-    AND mm.fk_miniature = m.pk_miniature
+    SELECT b.pk_background, ch.gender, count(*) as effectif
+    FROM character ch, background b
+    WHERE ch.fk_background = b.pk_background
+    GROUP BY b.pk_background, ch.gender;
 </p>
 
 
-Résultat : [requête 4.csv](https://github.com/ellieiri/enluminures_arthuriennes/files/10474335/requete.4.csv)
+Résultat : [requete_2_arriere_plan.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385847/requete_2_arriere_plan.csv)
+
+
+
+
+</body>
+</html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+## Compter les arrière-plans par genre
+
+<body>
+    <p>
+        
+    SELECT b.pk_background, ch.gender, count(*) as effectif
+    FROM character ch, background b
+    WHERE ch.fk_background = b.pk_background
+    GROUP BY b.pk_background, ch.gender;
+</p>
+
+
+Résultat : [requete_2_arriere_plan.csv](https://github.com/ellieiri/enluminures_trobairitz/files/12385847/requete_2_arriere_plan.csv)
+
 
 
 
